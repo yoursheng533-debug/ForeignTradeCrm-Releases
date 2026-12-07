@@ -1,28 +1,21 @@
 {
-  "version": "1.7.62",
-  "commit": "679a183a2df9bade3d79eae66768a4181e82d191",
+  "version": "1.7.65",
+  "commit": "beaaa46e4c4def06bd519cad32cad22625a67bde",
   "packages": [
     {
-      "file": "ForeignTradeCrm-Online-win-x64-v1.7.62-679a183a2df9.zip",
+      "file": "ForeignTradeCrm-Online-win-x64-v1.7.65-beaaa46e4c4d.zip",
       "mode": "online",
-      "sha256": "1cf34def85c7c4f7e463589e4593fd623e615f5e45ca592cfc5e9fad747e220f",
-      "bytes": 103745461,
-      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.62/ForeignTradeCrm-Online-win-x64-v1.7.62-679a183a2df9.zip"
+      "sha256": "b8980e3968d564660d53d460ae5e85b5a28d840ce21de74a3cbfe483053fe8bd",
+      "bytes": 103756702,
+      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.65/ForeignTradeCrm-Online-win-x64-v1.7.65-beaaa46e4c4d.zip"
     },
     {
-      "file": "ForeignTradeCrm-Offline-win-x64-v1.7.62-679a183a2df9.zip",
+      "file": "ForeignTradeCrm-Offline-win-x64-v1.7.65-beaaa46e4c4d.zip",
       "mode": "offline",
-      "sha256": "0b1a27f7256c297ca78a91e268caefb0d70ad3552d89481b1f50f23139366511",
-      "bytes": 103745076,
-      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.62/ForeignTradeCrm-Offline-win-x64-v1.7.62-679a183a2df9.zip"
+      "sha256": "7ef041de405f25c9b2679a736debca3584a022821b2d2b0082ef6894c65d1577",
+      "bytes": 103756313,
+      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.65/ForeignTradeCrm-Offline-win-x64-v1.7.65-beaaa46e4c4d.zip"
     }
   ],
-  "repairTool": {
-    "file": "ForeignTradeCrm-Update-Repair-win-x64-v1.7.62-679a183a2df9.zip",
-    "mode": "repair-tool",
-    "bytes": 95155006,
-    "sha256": "db76ed3dfdf1e98282d908430d9aae7fe8b12b2ccb1ef382471b9e0971240b42",
-    "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.62/ForeignTradeCrm-Update-Repair-win-x64-v1.7.62-679a183a2df9.zip"
-  },
-  "notes": "外贸 CRM v1.7.62，包含采购、出运、验货、订单银行及客户文件数量更新。安装后保留原数据、邮件和连接配置。旧客户端若遇到 HTTPS 或下载校验失败，可使用正式发布页的一键修复包。"
+  "notes": "外贸 CRM v1.7.65，新增出运混装、纸箱筛选和订单付款渠道管理。"
 }
