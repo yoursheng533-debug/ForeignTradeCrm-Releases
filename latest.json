@@ -1,21 +1,21 @@
 {
-  "version": "1.7.65",
-  "commit": "beaaa46e4c4def06bd519cad32cad22625a67bde",
+  "version": "1.7.66",
+  "commit": "5eba56743094c2e7df623cd53624f3a12db46f14",
   "packages": [
     {
-      "file": "ForeignTradeCrm-Online-win-x64-v1.7.65-beaaa46e4c4d.zip",
+      "file": "ForeignTradeCrm-Online-win-x64-v1.7.66-5eba56743094.zip",
       "mode": "online",
-      "sha256": "b8980e3968d564660d53d460ae5e85b5a28d840ce21de74a3cbfe483053fe8bd",
-      "bytes": 103756702,
-      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.65/ForeignTradeCrm-Online-win-x64-v1.7.65-beaaa46e4c4d.zip"
+      "sha256": "273296852bfc4e1f527ecb014117a2ec4e8a286ee3915d90deef4305a4c17661",
+      "bytes": 103759873,
+      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.66/ForeignTradeCrm-Online-win-x64-v1.7.66-5eba56743094.zip"
     },
     {
-      "file": "ForeignTradeCrm-Offline-win-x64-v1.7.65-beaaa46e4c4d.zip",
+      "file": "ForeignTradeCrm-Offline-win-x64-v1.7.66-5eba56743094.zip",
       "mode": "offline",
-      "sha256": "7ef041de405f25c9b2679a736debca3584a022821b2d2b0082ef6894c65d1577",
-      "bytes": 103756313,
-      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.65/ForeignTradeCrm-Offline-win-x64-v1.7.65-beaaa46e4c4d.zip"
+      "sha256": "05a05740a67d8d38c5d1f6e595c19fa412c1fb812326e4b59b1733ec7eeba55f",
+      "bytes": 103759488,
+      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.66/ForeignTradeCrm-Offline-win-x64-v1.7.66-5eba56743094.zip"
     }
   ],
-  "notes": "外贸 CRM v1.7.65，新增出运混装、纸箱筛选和订单付款渠道管理。"
+  "notes": "外贸 CRM v1.7.66，新增外包装尺寸和自重批量填写、单格复制及汇总。在线邮箱配置按 CRM 账号同步，缺少邮箱密码时会提醒。"
 }
