@@ -1,21 +1,28 @@
 {
-  "version": "1.7.66",
-  "commit": "5eba56743094c2e7df623cd53624f3a12db46f14",
+  "version": "1.7.85",
+  "commit": "37fb865f6c4bb9cb3e13335a5e6dcdd13f7728f3",
   "packages": [
     {
-      "file": "ForeignTradeCrm-Online-win-x64-v1.7.66-5eba56743094.zip",
+      "file": "ForeignTradeCrm-Online-win-x64-v1.7.85-37fb865f6c4b.zip",
       "mode": "online",
-      "sha256": "273296852bfc4e1f527ecb014117a2ec4e8a286ee3915d90deef4305a4c17661",
-      "bytes": 103759873,
-      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.66/ForeignTradeCrm-Online-win-x64-v1.7.66-5eba56743094.zip"
+      "sha256": "d6bffeabc0f998dbb6fdc8be0b400ddcb2a6f504e6184922f939c2a83ba667f6",
+      "bytes": 94491295,
+      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.85/ForeignTradeCrm-Online-win-x64-v1.7.85-37fb865f6c4b.zip"
     },
     {
-      "file": "ForeignTradeCrm-Offline-win-x64-v1.7.66-5eba56743094.zip",
+      "file": "ForeignTradeCrm-Offline-win-x64-v1.7.85-37fb865f6c4b.zip",
       "mode": "offline",
-      "sha256": "05a05740a67d8d38c5d1f6e595c19fa412c1fb812326e4b59b1733ec7eeba55f",
-      "bytes": 103759488,
-      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.66/ForeignTradeCrm-Offline-win-x64-v1.7.66-5eba56743094.zip"
+      "sha256": "a216bf21a30f48f129cfbc0d2797521f7a193147658017928bf28fa74bbde2f1",
+      "bytes": 94490903,
+      "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.85/ForeignTradeCrm-Offline-win-x64-v1.7.85-37fb865f6c4b.zip"
     }
   ],
-  "notes": "外贸 CRM v1.7.66，新增外包装尺寸和自重批量填写、单格复制及汇总。在线邮箱配置按 CRM 账号同步，缺少邮箱密码时会提醒。"
+  "repairTool": {
+    "file": "ForeignTradeCrm-Update-Repair-win-x64-v1.7.85-37fb865f6c4b.zip",
+    "mode": "repair-tool",
+    "bytes": 85900720,
+    "sha256": "7e597de171818fbed6a3ffb24c06ab01684d6c4710c6383c0f8dd66b163e7e03",
+    "url": "https://github.com/yoursheng533-debug/ForeignTradeCrm-Releases/releases/download/v1.7.85/ForeignTradeCrm-Update-Repair-win-x64-v1.7.85-37fb865f6c4b.zip"
+  },
+  "notes": "外贸 CRM v1.7.85：修复水单收汇金额汇总与认领校验，包含邮件快速文本共用、发件人签名切换、出运报关和验货更新。"
 }
